@@ -99,3 +99,22 @@ yarn ios
 ## License
 
 Licensed under [Apache v2.0](LICENSE)
+
+## Environment Variables (`.env.sample`) & Scripts
+
+### Environment Variables
+Copy `.env.sample` to `.env` and configure:
+
+| Variable | Example | Description |
+| :--- | :--- | :--- |
+| `ENV` | `development` | Target build/runtime environment |
+| `API_HOST` | `https://api.example.com` | Backend API base URL |
+| `BUILD_VERSION` | `1.0.0` | Application build version string |
+| `SAFETYNET_KEY` | `your_safetynet_key` | Android SafetyNet attestation API key |
+| `HIDE_DEBUG` | `true` | Hide debug UI controls |
+| `TEST_TOKEN` | `your_test_token` | Token used for automated/E2E tests |
+
+### Additional Scripts (`package.json`)
+- `npm run lint` / `npm run lint:fix` — Run ESLint across `.js,.jsx,.ts,.tsx`
+- `npm test` — Run Jest unit tests
+- `npm run test:ios` / `npm run test:android` — Run Detox E2E tests
